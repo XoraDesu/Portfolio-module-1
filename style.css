@@ -1,0 +1,313 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background: #162647;
+}
+
+h2 {
+    color: #d2ab17;
+    font-size: 45px;
+}
+
+.navbar {
+    background: #d2ab17;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+.navbar ul a {
+    color: #ffff;
+    margin: 20px 20px 20px 20px;
+    text-decoration: none;
+    font-size: large;
+}
+
+.navbar ul {
+    list-style-type: none;
+}
+
+#home {
+    background: linear-gradient(to bottom, #162647, #00033a);
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+#home p {
+    color: white;
+}
+
+/* start form here is animation for home page */
+#flip div:hover {
+    animation-play-state: paused;
+}
+
+#container {
+    font-size: 36px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #999;
+}
+
+#flip {
+    display: inline-block;
+    height: 60px;
+    overflow: hidden;
+    vertical-align: middle;
+}
+
+#flip>div {
+    animation: show 5s linear infinite;
+}
+
+#flip>div>div {
+    height: 40px;
+    padding: 4px 12px;
+    margin-bottom: 45px;
+    background: #162647;
+    color: #d2ab17;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+}
+
+#flip>div>div:nth-child(1) {
+    background: #162647;
+}
+
+#flip>div>div:nth-child(3) {
+    background: #162647;
+}
+
+@keyframes show {
+    0% {
+        margin-top: -270px;
+    }
+
+    5% {
+        margin-top: -185px;
+    }
+
+    33% {
+        margin-top: -185px;
+    }
+
+    38% {
+        margin-top: -90px;
+    }
+
+    66% {
+        margin-top: -90px;
+    }
+
+    71% {
+        margin-top: 0px;
+    }
+
+    99.99% {
+        margin-top: 0px;
+    }
+
+    100% {
+        margin-top: -270px;
+    }
+}
+
+#about-us {
+    height: 800px;
+    background: #00033a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px 20px 20px;
+}
+
+.title {
+    font-size: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.PP {
+    max-width: 300px;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #d2ab17;
+    margin-left: 30px;
+}
+
+.PP:hover {
+    transform: scale(1.10);
+}
+
+.item {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.item h3 {
+    color: #a8a8a8;
+}
+
+.item p {
+    color: #a8a8a8;
+}
+
+.skill {
+    display: flex;
+    gap: 20px;
+}
+
+.skill div {
+    background: #d2ab17;
+    color: black;
+    padding: 5px;
+    border-radius: 25px;
+}
+
+.skill div:hover {
+    transform: scale(1.10);
+    background: #9c7e11;
+}
+
+#project {
+    background: #00033a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.projects-thumbnails {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.projects {
+    background: #162647;
+    padding: 30px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+}
+
+.thumbnail {
+    height: 200px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+.projects h3 {
+    color: #d2ab17;
+}
+
+.projects p {
+    color: #a8a8a8;
+}
+
+.projects:hover {
+    transform: scale(1.10);
+    background: #21396a;
+}
+
+#contact-us {
+    background: linear-gradient(to bottom, #00033a, #162647);
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact-us label {
+    color: #a8a8a8;
+}
+
+.input form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 10px;
+}
+
+form input {
+    height: 25px;
+    border-radius: 15px;
+    border: 0px solid;
+}
+
+form textarea {
+    height: 100px;
+    border-radius: 20px;
+    border: 0px solid;
+}
+
+form button {
+    background: #d2ab17;
+    border-radius: 10px;
+    border: 0px solid;
+    height: 30px;
+    margin-top: 10px;
+}
+
+form button:hover {
+    background: #9c7e11;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #a8a8a8;
+}
+
+.tablet-warning {
+    display: none;
+}
+
+@media screen and (min-width: 0px) and (max-width: 750px) {
+    .tablet-warning {
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 9999;
+        width: 100vw;
+        height: 100vh;
+        background: #00033a;
+        color: white;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    body>*:not(.tablet-warning) {
+        display: none !important;
+    }
+}
